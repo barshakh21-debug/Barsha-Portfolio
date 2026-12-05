@@ -1,7 +1,4 @@
-﻿
-# 🌐 Barsha's Personal Portfolio
-
-
+<h1 align="center">🌐 Barsha's Portfolio</h1>
 
 <h3 align="center">Aspiring Software Developer | B.Tech CSE Student</h3>
 
